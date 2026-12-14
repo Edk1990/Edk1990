@@ -3,6 +3,12 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=1d99f3&height=220&section=header&text=Eduardo%20Kalel&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Sustenta%C3%A7%C3%A3o%20N3%20%7C%20Integra%C3%A7%C3%B5es%20B2B%20%7C%20Observabilidade%20%7C%20Java%20%7C%20GenAI&descAlignY=55&descAlign=50" />
 </p>
 
+<!-- IDIOMA -->
+<p align="center">
+  <strong>🇧🇷 Português</strong> ·
+  <a href="https://github.com/Edk1990/Edk1990/blob/main/README.en.md">🇺🇸 English</a>
+</p>
+
 <!-- APRESENTAÇÃO -->
 <h2 align="center">👋 Olá, eu sou o Eduardo!</h2>
 
